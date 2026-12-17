@@ -1,0 +1,117 @@
+columns:
+    fuel:
+        name: Fuel
+        description: Energy carrier whose supply or demand responds to the price
+        type: case
+        coded: True
+        codes:
+            Crude Oil: Crude oil
+            Natural Gas: Natural gas, including liquefied natural gas
+            Gasoline: Gasoline (petrol)
+            Diesel: Diesel
+            Heating Oil: Heating oil
+            Car Fuels: Motor fuels (gasoline and diesel) taken together
+            Refined Oil Products: Refined oil products (aggregate)
+            LPG: Liquefied petroleum gas
+            Electricity: Electricity
+            Energy: Aggregate energy, all carriers
+    price_type:
+        name: Price type
+        description: Market level of the price that the elasticity refers to
+        type: case
+        coded: True
+        codes:
+            wholesale: Wholesale or spot price
+            retail: Price paid by end users
+    sector:
+        name: Sector
+        description: Sector whose demand responds. Supply entries use `economy`.
+        type: case
+        coded: True
+        codes:
+            household: Households, including small consumers where the source groups them together
+            industry: Industry
+            transport: Transport
+            power: Power generation
+            services: Services and commercial sector
+            non-transport: All sectors other than transport
+            economy: Whole economy or whole market
+    resource:
+        name: Resource type
+        description: Type of resource that is extracted (supply entries)
+        type: case
+        coded: True
+        codes:
+            total: All resource types, or no distinction made
+            conventional: Conventional resources
+            unconventional: Unconventional resources, e.g. shale or tight formations
+    timeframe:
+        name: Time frame
+        description: Time horizon over which supply or demand responds
+        type: case
+        coded: True
+        codes:
+            short-run: Short-run response
+            medium-run: Medium-run response (about two to three years)
+            long-run: Long-run response
+    region:
+        name: Region
+        description: Country or group of countries that the elasticity refers to
+        type: case
+        coded: True
+        codes:
+            Australia: Australia
+            Austria: Austria
+            Belgium: Belgium
+            Brazil: Brazil
+            Canada: Canada
+            China: China
+            Denmark: Denmark
+            Euro Area: Euro area
+            Europe: Europe (country coverage differs by source)
+            Finland: Finland
+            France: France
+            Germany: Germany
+            Greece: Greece
+            Iceland: Iceland
+            India: India
+            Industrialising economies: Industrialising economies, as defined by the source
+            Iran: Iran
+            Ireland: Ireland
+            Italy: Italy
+            Japan: Japan
+            Netherlands: Netherlands
+            New Zealand: New Zealand
+            non-OECD: Non-OECD countries
+            non-OECD income growers: Non-OECD countries with fast income growth, as defined by the source
+            non-OECD other countries: Non-OECD countries other than income growers, as defined by the source
+            non-OPEC: Oil producers outside OPEC
+            Norway: Norway
+            OECD: OECD member countries
+            OECD Europe: European OECD member countries
+            OPEC excluding Saudi Arabia: OPEC member countries other than Saudi Arabia
+            Portugal: Portugal
+            Rest of World: Rest of the world, as defined by the source
+            Russia: Russia
+            Saudi Arabia: Saudi Arabia
+            South Korea: South Korea
+            Spain: Spain
+            Sweden: Sweden
+            Switzerland: Switzerland
+            United Kingdom: United Kingdom
+            United States: United States
+            World: World
+variables:
+    custom:
+        Demand:
+            description: Own-price elasticity of demand
+            dimension: dimensionless
+            default_unit: dimensionless
+        Supply:
+            description: Own-price elasticity of supply
+            dimension: dimensionless
+            default_unit: dimensionless
+        Drilling:
+            description: Own-price elasticity of drilling activity (supply response through the number of wells drilled)
+            dimension: dimensionless
+            default_unit: dimensionless

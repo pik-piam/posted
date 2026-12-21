@@ -1,6 +1,6 @@
 {
   "title": "POSTED: Potsdam open-source techno-economic database",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "creators": [
     {
       "name": "Verpoort, Philipp C.",
@@ -53,5 +53,5 @@
     "title": "MIT Licence",
     "url": "http://www.opensource.org/licenses/MIT"
   },
-  "publication_date": "2026-07-04"
+  "publication_date": "2026-12-21"
 }
